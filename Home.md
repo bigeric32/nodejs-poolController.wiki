@@ -1,3 +1,5 @@
+> **This fork has moved.** It is archived and no longer updated. The current fork is **[bigEricPool/nodejs-poolController](https://github.com/bigEricPool/nodejs-poolController)**. The page below describes the old AutoSwg % test release (v0.1.0), since replaced by SWG Assist, and is kept as a record.
+
 # nodejs-poolController — AutoSwg % Fork
 
 This wiki documents the **AutoSwg %** feature and related fixes added in this
